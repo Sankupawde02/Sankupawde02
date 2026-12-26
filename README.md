@@ -92,3 +92,13 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF00C8,50:7B2FF7,100:00F7FF&height=120&section=footer"/>
 
 </div>
+
+---
+
+## 🐍 My Contribution Snake
+
+<div align="center">
+
+![Snake animation](https://raw.githubusercontent.com/Sankupawde02/Sankupawde02/output/github-contribution-grid-snake-dark.svg)
+
+</div>
