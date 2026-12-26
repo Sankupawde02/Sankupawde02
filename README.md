@@ -102,3 +102,13 @@
 ![Snake animation](https://raw.githubusercontent.com/Sankupawde02/Sankupawde02/output/github-contribution-grid-snake-dark.svg)
 
 </div>
+
+---
+
+## 📊 3D Contribution Graph
+
+<div align="center">
+
+![3D Contribution Graph](./profile-3d-contrib/profile-night-green.svg)
+
+</div>
