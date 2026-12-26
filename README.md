@@ -112,3 +112,13 @@
 ![3D Contribution Graph](./profile-3d-contrib/profile-night-green.svg)
 
 </div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Sankupawde02&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
+
+</div>
